@@ -1,0 +1,9 @@
+services:
+    mirtayna.alwayseditedfix.listener:
+        class: mirtayna\alwayseditedfix\event\listener
+        arguments:
+            - '@dbal.conn'
+            - '@user'
+            - '@config'
+        tags:
+            - { name: event.listener }

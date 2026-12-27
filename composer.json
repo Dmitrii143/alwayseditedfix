@@ -1,0 +1,23 @@
+{
+  "name": "mirtayna/alwayseditedfix",
+  "type": "phpbb-extension",
+  "description": "Восстанавливает блок «Отредактировано» (EDITED_MESSAGE / EDIT_REASON) на ЧПУ-страницах тем, которые рендерит phpBB SEO Framework Lite.",
+  "version": "1.0.0",
+  "time": "2026-12-26",
+  "license": "GPL-2.0-only",
+  "authors": [
+    {
+      "name": "Дмитрий Королёв"
+    }
+  ],
+  "require": {
+    "php": ">=8.1.0",
+    "phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
+  },
+  "extra": {
+    "display-name": "Mirtayna Always Show Edited Fix",
+    "soft-require": {
+      "phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
+    }
+  }
+}
